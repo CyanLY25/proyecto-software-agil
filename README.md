@@ -34,6 +34,6 @@ proyecto-software-agil/
 - **Base de datos:** PostgreSQL
 - **Control de versiones:** Git / GitHub
 
-## 👤 Alexander Leonel Rivas Cuzco - VII Ciclo
+## 👤 Alexander Leonel Rivas Cuzco - VIII Ciclo
 
 Trabajo académico — Ingeniería de Sistemas, Universidad Nacional de Trujillo (UNT)
